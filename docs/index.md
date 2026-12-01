@@ -4,7 +4,7 @@
 
 AgentGuard is a Python library for building resilient execution workflows. It helps manage idempotent operations, execution state, retries, recovery, and coordination—so failures don't automatically mean repeating work blindly.
 
-Whether you're building API integrations, background jobs, distributed workflows, or AI agents that execute external actions, AgentGuard provides primitives to make execution more predictable.
+Whether you're building API integrations, background jobs, or AI agents that execute external actions, AgentGuard provides primitives to make execution more predictable.
 
 ---
 
@@ -45,7 +45,7 @@ pip install -e .
 ```python
 from agentguard import idempotent
 
-@idempotent
+@guard
 def create_payment(customer_id: str, amount: int):
     # Your operation
     return {

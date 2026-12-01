@@ -67,7 +67,20 @@ nav:
   - Execution Engine:
       - Overview: engine/overview.md
       - API Reference:
-          - Coordinator:  api/coordinator.md
-          - Engine: api/engine.md
-          - Recovery: api/recovery.md
-          - Storage: api/storage.md
+            - Engine: api/engine.md
+            - Guard: api/guard.md
+            - Coordinator: api/coordinator.md
+
+            - Execution-Context: api/execution_context.md
+            - Execution-Policy: api/execution_policy.md
+            - Function-Register: api/function_register.md
+            - Backoff: api/backoff.md
+            - Fingerprint: api/fingerprint.md
+
+            - Transition: api/transition.md
+            - State-Machine: api/state_machine.md
+            - Operation-Record: api/operation_record.md
+
+            - Idempotency: api/idempotency.md
+            - Storage: api/storage.md
+            - Recovery: api/recovery.md
